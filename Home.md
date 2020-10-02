@@ -96,7 +96,8 @@ __Ansible playbook__:
 
 __You can chose which of the above modules to run customising the the 'modules.yml' file in your profiles__
 
-##Profiles
+# Profiles
+
 Splinter supports 3 levels of profile listed here from least to most important:
 
 1. `marcomc.splinter_toolkit default values`:
