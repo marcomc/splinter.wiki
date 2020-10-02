@@ -18,7 +18,7 @@
 # Description
 Provision a machine with the company defined standards for settings and software with different flavours for each department or employee role.
 
-__Configure a provisioning package on the system administrator and distribute it to the machines that you have to provision.__
+>Configure a provisioning package on the system administrator and distribute it to the machines that you have to provision.
 
 Prepare a provisioning package configured with:
 * A `base` profile with standard settings that will apply to all the machine.
@@ -27,7 +27,7 @@ Prepare a provisioning package configured with:
 * Filevault2 encryption certificates
 * Antivirus installer (only Sophos Endpoint is supported at the moment)
 
-For example:
+Profiles example:
 
 `base` profile:
 * Common admin username and profile picture.
