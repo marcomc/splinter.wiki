@@ -214,6 +214,12 @@ See the [content of example-splinter.cfg](example-splinter.cfg) for a detailed d
 Equivalent command-line parameters
     
         ./splinter -v provision -u 'newemployee' -f 'New Employee' -p 'password' -b 'common-profile' -r 'developer-profile' -a 'mycompany' -g 'splinter-profiles' -h 'New-Mac-For-New-Employee'
+
+__Note: For the computer name to applied, make sure to set__:
+
+        # file: <base_profile>/modules.yml
+
+        configure_system: yes
         
 ## Enable Filevalut2 encryption
 
