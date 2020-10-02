@@ -12,7 +12,9 @@ An opinionated provisioning tool for macOS automated with Ansible
   * [Deployable packages](deployable-packages)
 
 ## What does Splinter do?
-Spliter uses a bash script to install the minimum requirements to run Ansible within a dedicated Python environment, then run an Ansible playbook that will run the full provisioning of a macOS system
+Splinter uses a bash script to install the minimum requirements to run Ansible within a dedicated Python environment, then run an Ansible playbook that will run the full provisioning of a macOS system
+
+> You can customise your provisioning activating toggling modules and modifying attributes via the use of `profiles`.
 
 __BASH script__:
 * Ask for current user password
