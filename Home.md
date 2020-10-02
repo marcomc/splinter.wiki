@@ -99,6 +99,8 @@ Splinter uses a bash script to install the minimum requirements to run Ansible w
 __You can choose which of the above modules to run customising the the 'modules.yml' file in your profiles__
 
 # Use cases
+> each link contains step-by-step instructions
+
 1. [Provision a Mac for a new employee](https://github.com/marcomc/splinter/wiki/Provision-a-Mac-for-a-new-employee)
 2. [Build a backup Mac](https://github.com/marcomc/splinter/wiki/Build-a-backup-Mac)
 3. [Migrate to a new Mac](https://github.com/marcomc/splinter/wiki/Migrate-to-a-new-Mac)
