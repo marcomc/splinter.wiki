@@ -2,7 +2,7 @@
     * [Install Splinter in the System Administrator computer](#install-splinter-in-the-system-administrator-computer)
     * [Configure your custom profiles](#configure-your-custom-profiles)
         * [Enable and configure the desired provisioning modules](#enable-and-configure-the-desired-provisioning-modules)
-    * [Upload your custom profiles to your Github account](#upload-your-custom-profiles-to-your github-account)
+    * [Upload your custom profiles to your Github account](#upload-your-custom-profiles-to-your-github-account)
     * [Create your custom configuration files](#create-your-custom-configuration-files)
     * [Enable Filevalut2 encryption](#enable-filevalut2-encryption)
         * [Generate a new encryption certificate](#generate-a-new-encryption-certificate)
