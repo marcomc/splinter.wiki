@@ -8,9 +8,9 @@ An opinionated provisioning tool for macOS automated with Ansible
 ```
 * [What does Splinter do?](#what-does-splinter-do)
 * [Profiles](#profiles)
-* [Other Capabilities](#other-capabilities)
-  * [Custom Profiles repositories](#custom-profiles-repositories)
-  * [Deployable packages](deployable-packages)
+* [Custom Profiles repositories](#custom-profiles-repositories)
+* [Deployable packages](deployable-packages)
+* [Python environment to run Ansible](python-environment-to-run-Ansible)
 
 # What does Splinter do?
 Splinter uses a bash script to install the minimum requirements to run Ansible within a dedicated Python environment, then run an Ansible playbook that will run the full provisioning of a macOS system
@@ -45,12 +45,11 @@ __Ansible playbook__:
 * Install Sophos Antivirus Endpoint (if an installer URL or zip file are provided)
 * Create a new employee's Account (`target_user_id`)
 * Configure ssh for the new user:
-  * creates its RSA SSH key pair
-  * setup the ssh_config
-    * define some default parameters
-    * optionally add an SSH proxy server definition
+  * Creates its RSA SSH key pair
+  * Setup the ssh_config
+    * Define some default parameters
+    * Add an SSH proxy server definition (optional)
 * Activate FileVault2
-  * for both current and target users
 * Install/Configure Hombrew:
   * Allow multi-user administration allowing all members of the chosen group to Read/Write (by default it is `admin` group)
   * Enable Auto-updates
@@ -113,14 +112,14 @@ Splinter supports 3 levels of profile listed here from least to most important:
     These are specific role profiles where you can define only the settings that you want to customise for each role of machine or employee that will override some or all of the settings specified in your `base` profile.
 
     > i.e. `finance`, `developer`, `devops`, `fe-developer`, `marketing`
-### Other Capabilities
-#### Custom Profiles repositories
+
+# Custom Profiles repositories
 Splinter support custom profiles stored in a Github repository.
 >They can be download on-the-fly during the provisioning.
 
 __This is helpful for a central support team to maintain profiles to be used company-wise while letting the employees in a satellite office run their own provisioning__
 
-#### Deployable packages
+# Deployable packages
 > If you are deploying a FileVaultMaster keychain file, __make sure to remove the private key from it__
 
 Splinter can create deployable packages with pre-installed dependencies such as Python, Ansible, Galaxy roles and profiles to copied to the target machines.
@@ -129,3 +128,17 @@ You could also include manually download installation packages for non-MacAppsSt
 Advantages:
 1. __reduce the provisioning time if you have a limited internet bandwidth__
 2. __can configure pre-packages provisioning to distribute to various offices__
+
+
+# Python environment to run Ansible
+
+Python is provided by default via a custom [Conda package](https://github.com/marcomc/splinter-conda)
+> alternatively an on-the-fly Pyenv installation can be used as well.
+
+Having Python running within a pre-configured project's specific environments means that the target system won't be polluted with any python package that might be undesired by the user.
+
+To choose which python environment to run:
+
+      ./plinter.sh --env [conda|pyenv] install .....
+
+> `Conda` makes the provisioning dependencies installation much faster because comes in a preconfigured package `already loaded with Ansible` and doesn't require any Pip package installation.
