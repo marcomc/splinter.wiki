@@ -18,7 +18,8 @@
 # Description
 Provision a machine with the company defined standards for settings and software with different flavours for each department or employee role.
 
-> Configure a provisioning package on the system administrator and distribute it to the machines that you have to provision.
+__Configure a provisioning package on the system administrator and distribute it to the machines that you have to provision.__
+
 Prepare a provisioning package configured with:
 * A `base` profile with standard settings that will apply to all the machine.
 * and `role` profiles with settings dedicated to the department or employee role.
