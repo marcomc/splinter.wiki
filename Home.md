@@ -15,24 +15,24 @@ An opinionated provisioning tool for macOS automated with Ansible
 # What does Splinter do?
 Splinter uses a bash script to install the minimum requirements to run Ansible within a dedicated Python environment, then run an Ansible playbook that will run the full provisioning of a macOS system
 
-> You can customise your provisioning activating toggling modules and modifying attributes via the use of `[profiles](#profiles)`.
+> You can customise your provisioning activating toggling modules and modifying attributes via the use of [profiles](#profiles).
 
 __BASH script__:
 * Ask for current user password
   * will be used for sudo during the whole provisioning
 * Enable passwordless sudo
-* Check and fix install dir path permissions
+* Check and fix install-dir path permissions
 * Install requirements
   * Conda or Pyenv and Homebrew
-* Activate conda or pyenv
+* Activate Conda or Pyenv
 * Install python 3.x
 * Upgrade pip to the latest version
 * install pip dependencies
   * ansible
   * wheel
   * passlib
-* update ansible galaxy roles
-* run ansible playbook
+* update Ansible Galaxy roles
+* run Ansible Playbook
 * restore path permissions
 * disable passwordless sudo
 
@@ -42,24 +42,24 @@ __Ansible playbook__:
 * Install GNU tar via Homebrew
 * Update the current user Profile Picture
 * Set the ComputerName & LocalHostName
-* Install Sophos Antivirus Endpoint (if an installer url or zip file are provided)
-* Create the a new employee's Account (`target_user_id`)
+* Install Sophos Antivirus Endpoint (if an installer URL or zip file are provided)
+* Create a new employee's Account (`target_user_id`)
 * Configure ssh for the new user:
   * creates its RSA SSH key pair
   * setup the ssh_config
     * define some default parameters
-    * optionally add a SSH proxy server definition
+    * optionally add an SSH proxy server definition
 * Activate FileVault2
   * for both current and target users
 * Install/Configure Hombrew:
   * Allow multi-user administration allowing all members of the chosen group to Read/Write (by default it is `admin` group)
-  * Enable Autoupdates
+  * Enable Auto-updates
     * define a threshold to consider cached database still fresh
     * setup a LaunchAgent to refresh the cached database periodically
   * Install desired taps
   * Install desired packages
   * Install desired Cask applications
-* Install __global__ (system wide) packages:
+* Install __global__ (system-wide) packages:
   * Install desired NPM packages
   * Install desired PIP packages
   * Install desired Composer packages
@@ -90,11 +90,11 @@ __Ansible playbook__:
   * via Macprefs backup
   * via Mackup sync tool
 * Install applications from the Mac App Store (MAS apps)
-* Install applications from direct links (non MAS apps)
+* Install applications from direct links (non-MAS apps)
 * Install SetApp applications store (from which you can install additional apps)
 * Run custom post-provision tasks
 
-__You can chose which of the above modules to run customising the the 'modules.yml' file in your profiles__
+__You can choose which of the above modules to run customising the the 'modules.yml' file in your profiles__
 
 # Profiles
 
@@ -118,7 +118,7 @@ Splinter supports 3 levels of profile listed here from least to most important:
 Splinter support custom profiles stored in a Github repository.
 >They can be download on-the-fly during the provisioning.
 
-__This is helpful for a central support team to maintain profiles to be used company wise while letting the employees in a satellite office to run their own provisioning__
+__This is helpful for a central support team to maintain profiles to be used company-wise while letting the employees in a satellite office run their own provisioning__
 
 #### Deployable packages
 > If you are deploying a FileVaultMaster keychain file, __make sure to remove the private key from it__
