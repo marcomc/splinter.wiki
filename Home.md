@@ -1,0 +1,111 @@
+```
+  _______  _____         _____ __   _ _______ _______  ______
+  |______ |_____] |        |   | \  |    |    |______ |_____/
+  ______| |       |_____ __|__ |  \_|    |    |______ |    \_
+
+         2020 (c) MarcoMC - github.com/marcomc/splinter
+An opinionated provisioning tool for macOS automated with Ansible
+```
+* [What does Splinter do?](#what-does-splinter-do)
+* [Other Capabilities](#other-capabilities)
+  * [Custom Profiles repositories](#custom-profiles-repositories)
+  * [Deployable packages](deployable-packages)
+
+## What does Splinter do?
+Spliter uses a bash script to install the minimum requirements to run Ansible within a dedicated Python environment, then run an Ansible playbook that will run the full provisioning of a macOS system
+
+__BASH script__:
+* Ask for current user password
+  * will be used for sudo during the whole provisioning
+* Enable passwordless sudo
+* Check and fix install dir path permissions
+* Install requirements
+  * Conda or Pyenv and Homebrew
+* Activate conda or pyenv
+* Install python 3.x
+* Upgrade pip to the latest version
+* install pip dependencies
+  * ansible
+  * wheel
+  * passlib
+* update ansible galaxy roles
+* run ansible playbook
+* restore path permissions
+* disable passwordless sudo
+
+__Ansible playbook__:
+* Allow passwordless sudo if it is not already active
+* Disables Apps Quarantine for the time of the provisioning only
+* Install GNU tar via Homebrew
+* Update the current user Profile Picture
+* Set the ComputerName & LocalHostName
+* Install Sophos Antivirus Endpoint (if an installer url or zip file are provided)
+* Create the a new employee's Account (`target_user_id`)
+* Configure ssh for the new user:
+  * creates its RSA SSH key pair
+  * setup the ssh_config
+    * define some default parameters
+    * optionally add a SSH proxy server definition
+* Activate FileVault2
+  * for both current and target users
+* Install/Configure Hombrew:
+  * Allow multi-user administration allowing all members of the chosen group to Read/Write (by default it is `admin` group)
+  * Enable Autoupdates
+    * define a threshold to consider cached database still fresh
+    * setup a LaunchAgent to refresh the cached database periodically
+  * Install desired taps
+  * Install desired packages
+  * Install desired Cask applications
+* Install __global__ (system wide) packages:
+  * Install desired NPM packages
+  * Install desired PIP packages
+  * Install desired Composer packages
+  * Install desired Ruby gems
+* Configure macOS system-wide settings:
+  * Application Firewall
+  * Date & Time, Timezone & Formats
+  * Display(s)
+  * Energy Saver
+  * Login Window
+* Configure macOS user's settings (for targe_user_id)
+  * Activity Monitor
+  * App Store
+  * Dashboard
+  * Desktop and Screen Saver
+  * Disk Image handling
+  * Finder
+  * Hot-Corners
+  * Keyboard
+  * Language and Region
+  * Mission Control
+  * Safari
+  * SetupAssistant (chose to skip some or all setup questions)
+  * Spotlight
+  * Trackpad
+* Restore dotfiles (3 distinct methods):
+  * via a private dotfile repository
+  * via Macprefs backup
+  * via Mackup sync tool
+* Install applications from the Mac App Store (MAS apps)
+* Install applications from direct links (non MAS apps)
+* Install SetApp applications store (from which you can install additional apps)
+* Run custom post-provision tasks
+
+__You can chose which of the above modules to run customising the the 'modules.yml' file in your profiles__
+
+### Other Capabilities
+#### Custom Profiles repositories
+Splinter support custom profiles stored in a Github repository.
+>They can be download on-the-fly during the provisioning.
+
+__This is helpful for a central support team to maintain profiles to be used company wise while letting the employees in a satellite office to run their own provisioning__
+
+#### Deployable packages
+> If you are deploying a FileVaultMaster keychain file, __make sure to remove the private key from it__
+
+Splinter can create deployable packages with pre-installed dependencies such as Python, Ansible, Galaxy roles and profiles to copied to the target machines.
+You could also include manually download installation packages for non-MacAppsStore applications (i.e. antivirus software)
+
+Advantages:
+1. __reduce the provisioning time if you have a limited internet bandwidth__
+2. __can configure pre-packages provisioning to distribute to various offices__
