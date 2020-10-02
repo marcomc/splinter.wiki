@@ -1,3 +1,4 @@
+* [Description](description)
 * [Prepare the provisioning](#prepare-the-provisioning)
     * [Install Splinter in the System Administrator computer](#install-splinter-in-the-system-administrator-computer)
     * [Configure your custom profiles](#configure-your-custom-profiles)
