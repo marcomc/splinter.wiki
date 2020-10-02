@@ -7,17 +7,19 @@
 An opinionated provisioning tool for macOS automated with Ansible
 ```
 * [What does Splinter do?](#what-does-splinter-do)
+  * [BASH script](#bash-script)
+  * [Ansible playbook](#ansible-playbook)
 * [Profiles](#profiles)
 * [Custom Profiles repositories](#custom-profiles-repositories)
-* [Deployable packages](deployable-packages)
-* [Python environment to run Ansible](python-environment-to-run-Ansible)
+* [Deployable packages](#deployable-packages)
+* [Python environment to run Ansible](#python-environment-to-run-Ansible)
 
 # What does Splinter do?
 Splinter uses a bash script to install the minimum requirements to run Ansible within a dedicated Python environment, then run an Ansible playbook that will run the full provisioning of a macOS system
 
 > You can customise your provisioning activating toggling modules and modifying attributes via the use of [profiles](#profiles).
 
-__BASH script__:
+BASH script
 * Ask for current user password
   * will be used for sudo during the whole provisioning
 * Enable passwordless sudo
@@ -36,7 +38,7 @@ __BASH script__:
 * restore path permissions
 * disable passwordless sudo
 
-__Ansible playbook__:
+Ansible playbook
 * Allow passwordless sudo if it is not already active
 * Disables Apps Quarantine for the time of the provisioning only
 * Install GNU tar via Homebrew
