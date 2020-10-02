@@ -1,5 +1,3 @@
-# Use cases
-
 1. [Build a Mac for a new employee](#build-a-mac-for-a-new-employee)
 2. [Build a backup Mac](#build-a-backup-mac)
 3. [Migrate to a new Mac](#migrate-to-a-new-mac)
@@ -7,8 +5,8 @@
 5. [Restore your Mac favourite settings and software](#restore-your-mac-favourite-settings-and-software)
 6. [Create an additional account for your kids or partner](#create-an-additional-account-for-your-kids-or-partner)
 
-## Build a Mac for a new employee
-__Build a machine with the company chosen settings and software with different flavours for each department or employee role.__
+# Build a Mac for a new employee
+__Build a machine with the company defined standards for settings and software with different flavours for each department or employee role.__
 
 You can create a base profile with standard settings that will apply to all the machine.
 In addition to that, you can assign a specific role profile with settings dedicated to the department or employee role.
@@ -31,14 +29,14 @@ For example:
 `creative` role:
 * Additional applications set: Adobe Creative Suite ...
 
-## Build a backup Mac
+# Build a backup Mac
 Set up a spare machine ready to be used __with your preferred configurations where you find yourself comfortable and productive quickly__, prepared in case your main computer fails and need to go on repair for a few days. It happens!
 
-## Migrate to a new Mac
+# Migrate to a new Mac
 When migrating to a newer Mac, it is __sometimes preferable to start with a clean installation__ rather than a Mac-to-Mac migration to avoid bringing with you clutter files and configurations, but __with the perk of having your favourite settings and apps ready to go__.
 _For instance, when you think some virus or ad-ware might have compromised your machine_.
 
-## Rebuild a Mac to a clean state
+# Rebuild a Mac to a clean state
 When you want a fresh start and wipe your Mac to factory defaults to get reed of al the clutter accumulated in years.
 __You can have a quick restore of all your favourite settings and applications at once__ without manually go through the burden to chase, download and configure everything.
 
