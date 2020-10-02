@@ -19,7 +19,7 @@ Splinter uses a bash script to install the minimum requirements to run Ansible w
 
 > You can customise your provisioning activating toggling modules and modifying attributes via the use of [profiles](#profiles).
 
-# BASH script
+## BASH script
 * Ask for current user password
   * will be used for sudo during the whole provisioning
 * Enable passwordless sudo
@@ -38,7 +38,7 @@ Splinter uses a bash script to install the minimum requirements to run Ansible w
 * restore path permissions
 * disable passwordless sudo
 
-# Ansible playbook
+## Ansible playbook
 * Allow passwordless sudo if it is not already active
 * Disables Apps Quarantine for the time of the provisioning only
 * Install GNU tar via Homebrew
