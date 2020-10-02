@@ -5,7 +5,7 @@
 5. [Restore your Mac favourite settings and software](#restore-your-mac-favourite-settings-and-software)
 6. [Create an additional account for your kids or partner](#create-an-additional-account-for-your-kids-or-partner)
 
-# Build a Mac for a new employee
+# Provision a Mac for a new employee
 __Build a machine with the company defined standards for settings and software with different flavours for each department or employee role.__
 
 You can create a base profile with standard settings that will apply to all the machine.
