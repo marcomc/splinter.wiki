@@ -18,8 +18,6 @@
 # Description
 Provision a machine with the company defined standards for settings and software with different flavours for each department or employee role.
 
-Follow the [Step-by-step instruction]()
-
 Create a base profile with standard settings that will apply to all the machine.
 
 You can also assign a specific role profile with settings dedicated to the department or employee role.
