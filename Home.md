@@ -7,14 +7,15 @@
 An opinionated provisioning tool for macOS automated with Ansible
 ```
 * [What does Splinter do?](#what-does-splinter-do)
+* [Profiles](#profiles)
 * [Other Capabilities](#other-capabilities)
   * [Custom Profiles repositories](#custom-profiles-repositories)
   * [Deployable packages](deployable-packages)
 
-## What does Splinter do?
+# What does Splinter do?
 Splinter uses a bash script to install the minimum requirements to run Ansible within a dedicated Python environment, then run an Ansible playbook that will run the full provisioning of a macOS system
 
-> You can customise your provisioning activating toggling modules and modifying attributes via the use of `profiles`.
+> You can customise your provisioning activating toggling modules and modifying attributes via the use of `[profiles](#profiles)`.
 
 __BASH script__:
 * Ask for current user password
@@ -95,6 +96,22 @@ __Ansible playbook__:
 
 __You can chose which of the above modules to run customising the the 'modules.yml' file in your profiles__
 
+##Profiles
+Splinter supports 3 levels of profile listed here from least to most important:
+
+1. `marcomc.splinter_toolkit default values`:
+   This is a collection of sensible default values contained in the Ansible role [marcomc.splinter_toolkit](https://github.com/marcomc/ansible-role-splinter-toolkit/tree/master/defaults/main)
+
+2. `profiles/base`:
+   This is a set of default values that you can _customise and rename as you prefer_.
+
+   > If you are handling many different profiles i.e. `finance`, `developer`, `devops`, `fe-developer`, `marketing` you can have a base default set with the common company defaults to apply to all new machines.
+
+3. `profiles/<role-profile>`:
+
+    These are specific role profiles where you can define only the settings that you want to customise for each role of machine or employee that will override some or all of the settings specified in your `base` profile.
+
+    > i.e. `finance`, `developer`, `devops`, `fe-developer`, `marketing`
 ### Other Capabilities
 #### Custom Profiles repositories
 Splinter support custom profiles stored in a Github repository.
