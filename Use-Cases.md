@@ -1,4 +1,4 @@
-1. [Build a Mac for a new employee](#build-a-mac-for-a-new-employee)
+1. [Provision a Mac for a new employee](#provision-a-mac-for-a-new-employee)
 2. [Build a backup Mac](#build-a-backup-mac)
 3. [Migrate to a new Mac](#migrate-to-a-new-mac)
 4. [Rebuild your Mac to a clean state](#rebuild-a-mac-to-a-clean-state)
