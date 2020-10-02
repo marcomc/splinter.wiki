@@ -18,9 +18,14 @@
 # Description
 Provision a machine with the company defined standards for settings and software with different flavours for each department or employee role.
 
-Create a base profile with standard settings that will apply to all the machine.
+> Configure a provisioning package on the system administrator and distribute it to the machines that you have to provision.
+Prepare a provisioning package configured with:
+* A `base` profile with standard settings that will apply to all the machine.
+* and `role` profiles with settings dedicated to the department or employee role.
+* configuration files for each machine
+* Filevault2 encryption certificates
+* Antivirus installer (only Sophos Endpoint is supported at the moment)
 
-You can also assign a specific role profile with settings dedicated to the department or employee role.
 For example:
 
 `base` profile:
