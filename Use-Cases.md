@@ -6,6 +6,9 @@
 6. [Create an additional account for your kids or partner](#create-an-additional-account-for-your-kids-or-partner)
 
 # Provision a Mac for a new employee
+
+[Step-by-step instruction](https://github.com/marcomc/splinter/wiki/Provision-a-Mac-for-a-new-employee)
+
 __Build a machine with the company defined standards for settings and software with different flavours for each department or employee role.__
 
 You can create a base profile with standard settings that will apply to all the machine.
@@ -28,8 +31,6 @@ For example:
 
 `creative` role:
 * Additional applications set: Adobe Creative Suite ...
-
-Follow the [step-by-step instruction](https://github.com/marcomc/splinter/wiki/Provision-a-Mac-for-a-new-employee)
 
 # Build a backup Mac
 Set up a spare machine ready to be used __with your preferred configurations where you find yourself comfortable and productive quickly__, prepared in case your main computer fails and need to go on repair for a few days. It happens!
