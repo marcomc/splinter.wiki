@@ -21,7 +21,7 @@ Provision a machine with the company defined standards for settings and software
 >Configure a provisioning package on the system administrator and distribute it to the machines that you have to provision.
 
 Prepare a provisioning package configured with:
-* A `base` profile with standard settings that will apply to all the machine.
+* The `base` profile with standard settings that will apply to all the machine.
 * and `role` profiles with settings dedicated to the department or employee role.
 * configuration files for each machine
 * Filevault2 encryption certificates
@@ -55,10 +55,10 @@ follow the [installation instructions](https://github.com/marcomc/splinter/wiki/
 
 In `./splinter/profiles/` you will find two initial example profiles:
 
-* base-example
+* base
 * example
 
-1. Create your `base` common profile
+1. Customise your `base` common profile
     
     > This profile is meant to contain common settings for all your computers and employees.
 
@@ -77,7 +77,7 @@ In `./splinter/profiles/` you will find two initial example profiles:
         * fe-developer
         * qa-team
 
-You can __modify or copy the `base-example` and `example` profiles__ provided with the initial `splinter` project folder to create your own profiles.
+You can __modify or copy the `base` and `example` profiles__ provided with the initial `splinter` project folder to create your own profiles.
 
 ### Enable and configure the desired provisioning modules
 
@@ -289,7 +289,7 @@ The above command will ask you to _set a master password_ and will create these 
 1. `FileVaultMaster.der.cer`: the DER certificate that will be used for the Filevault2 encryption
 2. `FileVaultMaster.keychain`: contains both the DER certificate and the master key password
 
-Leave the generated DER certificate in this directory and will be used for the encryption of the provisioned machine (the `base-example` profile is already set to use this file).
+Leave the generated DER certificate in this directory and will be used for the encryption of the provisioned machine (the `base` profile is already set to use this file).
 
 __Store the keychain file and the master key safely and remove it from the project folder__, so that you can use it to decrypt a computer where you do not have any user password to decrypt the filesystem.
 > To decrypt such computer you will have to [follow a specific Apple procedure](https://github.com/marcomc/ansible-role-macos-filevault2#unlock-a-users-startup-disk)
