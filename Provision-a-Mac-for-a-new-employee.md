@@ -14,6 +14,32 @@
     * [New machine provisioning](#new-machine-provisioning)
     * [Post Provisioning manual Steps](#post-provisioning-manual-steps)
 
+# Description
+Provision a machine with the company defined standards for settings and software with different flavours for each department or employee role.
+
+Follow the [Step-by-step instruction]()
+
+Create a base profile with standard settings that will apply to all the machine.
+
+You can also assign a specific role profile with settings dedicated to the department or employee role.
+For example:
+
+`base` profile:
+* Common admin username and profile picture.
+* Corporate FileVault2 recovery key certificate or keychain file.
+* Company unified desktop picture.
+* Default applications set: Slack, Skype, LastPass, Jira Client, Google Drive File Stream, Chrome, Firefox, Zoom...
+
+`admin` role:
+* Additional applications set: Microsoft Office, Citrix...
+
+`developer `role:
+* Additional applications set: Atom, Visual Studio, iTerm2, Docker Desktop, MacVim, Tunnelblick, VirtualBox ...
+* Homebrew packages: awscli, lastpass-cli, curl ...
+* System settings: show all extensions, show hidden files, show ~/Library folder ...
+
+`creative` role:
+* Additional applications set: Adobe Creative Suite ...
 # Prepare the provisioning
 
 ## Install Splinter in the System Administrator computer
