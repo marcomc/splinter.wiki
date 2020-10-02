@@ -7,12 +7,13 @@
 
 # Provision a Mac for a new employee
 
-[Step-by-step instruction](https://github.com/marcomc/splinter/wiki/Provision-a-Mac-for-a-new-employee)
+Provision a machine with the company defined standards for settings and software with different flavours for each department or employee role.
 
-__Build a machine with the company defined standards for settings and software with different flavours for each department or employee role.__
+Follow the [Step-by-step instruction](https://github.com/marcomc/splinter/wiki/Provision-a-Mac-for-a-new-employee)
 
-You can create a base profile with standard settings that will apply to all the machine.
-In addition to that, you can assign a specific role profile with settings dedicated to the department or employee role.
+Create a base profile with standard settings that will apply to all the machine.
+
+You can also assign a specific role profile with settings dedicated to the department or employee role.
 For example:
 
 `base` profile:
