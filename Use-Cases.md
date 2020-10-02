@@ -36,6 +36,8 @@ Set up a spare machine ready to be used __with your preferred configurations whe
 When migrating to a newer Mac, it is __sometimes preferable to start with a clean installation__ rather than a Mac-to-Mac migration to avoid bringing with you clutter files and configurations, but __with the perk of having your favourite settings and apps ready to go__.
 _For instance, when you think some virus or ad-ware might have compromised your machine_.
 
+Follow the [step-by-step instruction](https://github.com/marcomc/splinter/wiki/Provision-a-Mac-for-a-new-employee)
+
 # Rebuild a Mac to a clean state
 When you want a fresh start and wipe your Mac to factory defaults to get reed of al the clutter accumulated in years.
 __You can have a quick restore of all your favourite settings and applications at once__ without manually go through the burden to chase, download and configure everything.
