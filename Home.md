@@ -9,6 +9,7 @@ An opinionated provisioning tool for macOS automated with Ansible
 * [What does Splinter do?](#what-does-splinter-do)
   * [BASH script](#bash-script)
   * [Ansible playbook](#ansible-playbook)
+* [Use cases](#use-cases)
 * [Profiles](#profiles)
 * [Custom Profiles repositories](#custom-profiles-repositories)
 * [Deployable packages](#deployable-packages)
@@ -96,6 +97,14 @@ Splinter uses a bash script to install the minimum requirements to run Ansible w
 * Run custom post-provision tasks
 
 __You can choose which of the above modules to run customising the the 'modules.yml' file in your profiles__
+
+# Use cases
+1. [Provision a Mac for a new employee](https://github.com/marcomc/splinter/wiki/Provision-a-Mac-for-a-new-employee)
+2. [Build a backup Mac]()
+3. [Migrate to a new Mac]()
+4. [Rebuild your Mac to a clean state]()
+5. [Restore your Mac favourite settings and software]()
+6. [Create an additional account for your kids or partner]()
 
 # Profiles
 
