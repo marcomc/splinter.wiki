@@ -11,7 +11,7 @@
 
 >Creating a new account using a provisioning tool might seem overkill but Splinter provides some advantages
 
-Using Splinter to create a new account have a few advantages:
+Use Splinter when creating a new account to:
 
 * skip the hassle of going through all the Setup Assistant questions
 * skip the manual customisation of Dock, Finder and Trackpad gestures
