@@ -1,4 +1,4 @@
-# file:* [Description](#description)
+* [Description](#description)
 * [Prepare the provisioning](#prepare-the-provisioning)
     * [Install Splinter in the System Administrator computer](#install-splinter-in-the-system-administrator-computer)
     * [Configure your custom profiles](#configure-your-custom-profiles)
@@ -94,7 +94,7 @@ You can __modify or copy the `base` and `example` profiles__ provided with the i
 Each module has its own configuration file with its own attributes and toggles that you can customise.
 
 
-         examples of profiles
+        # examples of profiles
         
         profiles/
         │
@@ -130,7 +130,7 @@ Each module has its own configuration file with its own attributes and toggles t
 
 It is possible to pre-install a large variety of Mac applications of common user specifying them as Homebrew Casks list:
         
-         file <custom-profile>/homebrew.yml
+        # file: <custom-profile>/homebrew.yml
         
         homebrew_cask_apps:
             - atom
@@ -145,7 +145,7 @@ It is possible to pre-install a large variety of Mac applications of common user
 
 For profiles set up for __developers__ in general, it can be convenient to __specify a list of default of homebrew packages to pre-install common Unix tools used within the company__.
 
-         file <custom-profile>/homebrew.yml
+        # file: <custom-profile>/homebrew.yml
         
         homebrew_installed_packages:
             - autoconf
