@@ -6,7 +6,6 @@
         * [Upload your custom profiles to your Github account](#upload-your-custom-profiles-to-your-github-account)
     * [Create your custom configuration files](#create-your-custom-configuration-files)
     * [Enable Filevalut2 encryption](#enable-filevalut2-encryption)
-        * [Generate a new encryption certificate](#generate-a-new-encryption-certificate)
     * [Add Sophos Anti-Virus Endpoint installer](#add-sophos-anti-virus-endpoint-installer)
     * [Add custom profile and desktop background pictures](#add-custom-profile-and-desktop-background-pictures)
     * [Create the provisioning package](#create-the-provisioning-package)
@@ -224,6 +223,12 @@ __Note: For the computer name to applied, make sure to set__:
         configure_system: yes
         
 ## Enable Filevalut2 encryption
+
+Enable this Filevalut2 in your `base` profile:
+
+        # file: <base_profile>/modules.yml
+        
+        configure_filevault: yes
 
 Follow these instructions to [activate FileVault2 with an Institutional or Personal Recovery Key](https://github.com/marcomc/splinter/wiki/Enable-Filevalut2-encryption)
 
