@@ -81,14 +81,15 @@ You can __modify or copy the `base` and `example` profiles__ provided with the i
 
 ### Enable and configure the desired provisioning modules
 
-1. In your `base` profile include the __full set of configuration files with the full set of configuration attributes set the the most common desired values__.
+1. In your `base` profile include the __full set of configuration files with the full set of configuration attributes set the most common desired values__.
 
 2. In your `role` profiles include only the configuration files and attributes meant to override the `base` profile values according to specific needs of an employee role or machine use.
 
 >Any `role` profile setting will be merged with the settings defined in the `base` profiles(s). _The values defined in a role profile will have priority over the ones defined in the base profile_
 
-1. Toggle the `modules` you want to use for the provisioning in `<custom_profile>/modules.yml`
-2. Toggle the `system preferences` you want to customise `<custom_profile>/system_preferences.yml`
+3. Toggle the `modules` you want to use for the provisioning in `<custom_profile>/modules.yml`
+
+4. Toggle the `system preferences` you want to customise `<custom_profile>/system_preferences.yml`
 
 Each module has its own configuration file with its own attributes and toggles that you can customise.
 
