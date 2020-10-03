@@ -6,6 +6,7 @@
     * [Set account preferences](#set-account-preferences)
 * [Give Terminal permissions to modify your system](#give-terminal-permissions-to-modify-your-system)
 * [Run the provisioning](#run-the-provisioning)
+* [Post Provisioning manual Steps](#post-provisioning-manual-steps)
 
 # Description
 
@@ -151,3 +152,12 @@ Add the `Terminal` application (located in `/Applications/Utilities/`) to the "F
         ./splinter provision
 
 __When logging in for the first time the new user will be requested to change its password__
+
+# Post Provisioning manual Steps
+If you are using Filevault2 encryption, remember to manually enable the newly created account to unlock to disk (otherwise they won't be able to boot the computer if it is turned off).
+
+1. Open `System Preferences -> Security & Privacy -> FileVault`
+
+2. Authenticate to unlock the `Enable Users...` button
+
+3. Chose which users to allow to unlock the disk
