@@ -350,7 +350,7 @@ You can also add a custom company desktop background image
         
         # file: <base_profile>/system_preferences.yml
         
-        DesktopScreenSaver_Enabled:  yes
+        Configure_DesktopScreenSaver:  yes
         DesktopScreenSaver_BackGroundImage: "files/desktop_pictures/custom_desktop_image.jpg"
 
 
