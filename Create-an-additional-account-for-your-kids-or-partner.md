@@ -69,7 +69,7 @@ __All modules are disabled by default__, you will need to:
       # file: <base_profile>/modules.yml
       configure_system: no
       ```
-2. Toggle to `yes` only a few single system preferences you want to configure
+2. Toggle to `yes` only the single system preferences you want to configure
    > make sure to toggle to `no` any system preference you do not want to modify
 
         # file: <base_profile>/system_preferences.yml
@@ -83,7 +83,7 @@ __All modules are disabled by default__, you will need to:
         Configure_SetupAssistant:      yes # Enable Setup Assistant configurations
         Configure_Trackpad:            yes # Enable Trackpad configurations
 
-3. Customise the Dock with the list of application you want to new user have readily available:
+3. Customise the Dock with the list of applications you want the new user to have readily available:
 
         # file: <base_profile>/system_preferences.yml
 
@@ -92,7 +92,7 @@ __All modules are disabled by default__, you will need to:
           - /Applications/Safari.app
           - /Applications/Google Chrome.app
           - /Applications/Firefox.app
-          - .... and any of their favourite apps that you have already installed
+          - .... 
 
 ## Set desktop and profile pictures
 
