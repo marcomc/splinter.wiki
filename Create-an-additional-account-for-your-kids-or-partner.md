@@ -16,7 +16,7 @@ Use Splinter when creating a new account to:
 * skip the hassle of going through all the Setup Assistant questions
 * skip the manual customisation of Dock, Finder and Trackpad gestures
 * create a reusable setup in case you want to create more accounts
-* idempotent repeatable process
+* define an idempotent repeatable process
 
 # Install Splinter
 
