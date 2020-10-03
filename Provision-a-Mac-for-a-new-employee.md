@@ -1,4 +1,4 @@
-* [Description](#description)
+# file:* [Description](#description)
 * [Prepare the provisioning](#prepare-the-provisioning)
     * [Install Splinter in the System Administrator computer](#install-splinter-in-the-system-administrator-computer)
     * [Configure your custom profiles](#configure-your-custom-profiles)
@@ -192,7 +192,7 @@ You can create any number fo splinter configuration file in (`.cfg` INI format) 
 * Command-line parameters have priority over the attributes specified in the config file.
 
 
-         file: slinter.cfg
+        # file: slinter.cfg
         verbose="yes"
         
         custom_profiles_repo_account="mycompany"
@@ -227,7 +227,7 @@ __Note: For the computer name to applied, make sure to set__:
 
 Enable this Filevalut2 in your `base` profile:
 
-         file: <base_profile>/modules.yml
+        # file: <base_profile>/modules.yml
         
         `configure_filevault: yes`
 
@@ -245,7 +245,7 @@ The recovery key will be automatically generated after Filevalut2 is enabled and
 
 If you do NOT want a personal recovery key to be generated, set:
 
-         file: <base_profile>/filevault.yml
+        # file: <base_profile>/filevault.yml
         
         `filevault_norecoverykey: yes`
 
@@ -253,7 +253,7 @@ __Institutional Recovery Key__
 
 Enable this setting in your `base` profile:
 
-         file: <base_profile>/filevault.yml
+        # file: <base_profile>/filevault.yml
         
         `filevault_certificate: yes`
         
@@ -275,7 +275,7 @@ You can generate one of the above in a few different ways, and if you already ha
 
 If you are using your pre-existing DER certificate make sure to update link it correctly:
 
-         file: <base_profile>/filevault.yml
+        # file: <base_profile>/filevault.yml
         
         `filevault_certificate_file: 'files/certificates/FileVaultMaster.der.cer'`
 
@@ -309,7 +309,7 @@ If you have a company subscription for Sophos Anti-Virus Endpoint
     
 3. Enable Sophos configuration on your 'base' profile:
 
-             file: <base_profile>/modules.yml
+            # file: <base_profile>/modules.yml
             
             configure_sophos_endpoint:      no
             
@@ -330,12 +330,12 @@ You can add a custom and distinct company profile pictures (i.e. the company log
         
 2. Specify their `path/name` in the configuration files:
 
-         file: <base_profile>/current_user.yml
+        # file: <base_profile>/current_user.yml
         
         current_user_profile_picture: "files/profile_pictures/company_logo.png"
         
 
-         file: <base_profile>/new_user.yml
+        # file: <base_profile>/new_user.yml
         
         new_user_profile_picture_path: 'files/profile_pictures/department_logo.png'
         
@@ -348,7 +348,7 @@ You can also add a custom company desktop background image
         
 2. Specify its `path/name` in the configuration files:
         
-         file: <base_profile>/system_preferences.yml
+        # file: <base_profile>/system_preferences.yml
         
         DesktopScreenSaver_Enabled:  yes
         DesktopScreenSaver_BackGroundImage: "files/desktop_pictures/custom_desktop_image.jpg"  Background iamge
