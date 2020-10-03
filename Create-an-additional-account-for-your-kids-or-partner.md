@@ -4,6 +4,7 @@
     * [Set system preferences](#set-system-preferences)
     * [Set desktop and profile pictures](#set-desktop-and-profile-pictures)
     * [Set account preferences](#set-account-preferences)
+* [Give Terminal permissions to modify your system](#give-terminal-permissions-to-modify-your-system)
 * [Run the provisioning](#run-the-provisioning)
 
 # Description
@@ -123,7 +124,7 @@ __All modules are disabled by default__, you will need to:
         new_user_random_profile_picture:          no
         # This would require a few pictures to be put in `(splinter project)/files/profile_pictures/`
 
-# Give `Terminal` permissions to modify your system
+# Give Terminal permissions to modify your system
 > You can always revoke these permissions once the provisioning is complete
 
 Add the `Terminal` application (located in `/Applications/Utilities/`) to the "Full Disk Access" policy
