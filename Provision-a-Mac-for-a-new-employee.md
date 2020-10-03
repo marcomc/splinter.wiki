@@ -88,7 +88,7 @@ You can __modify or copy the `base` and `example` profiles__ provided with the i
 >Any `role` profile setting will be merged with the settings defined in the `base` profiles(s). _The values defined in a role profile will have priority over the ones defined in the base profile_
 
 1. Toggle the `modules` you want to use for the provisioning in `<custom_profile>/modules.yml`
-1. Toggle the `system preferences` you want to customise `<custom_profile>/system_preferences.yml`
+2. Toggle the `system preferences` you want to customise `<custom_profile>/system_preferences.yml`
 
 Each module has its own configuration file with its own attributes and toggles that you can customise.
 
