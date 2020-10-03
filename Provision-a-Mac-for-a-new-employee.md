@@ -229,7 +229,7 @@ Enable this Filevalut2 in your `base` profile:
 
         # file: <base_profile>/modules.yml
         
-        `configure_filevault: yes`
+        configure_filevault: yes
 
 If you want to use Filevault2 you have 2 options:
 
@@ -247,7 +247,7 @@ If you do NOT want a personal recovery key to be generated, set:
 
         # file: <base_profile>/filevault.yml
         
-        `filevault_norecoverykey: yes`
+        filevault_norecoverykey: yes
 
 __Institutional Recovery Key__
 
@@ -255,7 +255,7 @@ Enable this setting in your `base` profile:
 
         # file: <base_profile>/filevault.yml
         
-        `filevault_certificate: yes`
+        filevault_certificate: yes
         
 Using an __institutional recovery key__ is the recommended option for a company because:
 
@@ -277,7 +277,7 @@ If you are using your pre-existing DER certificate make sure to update link it c
 
         # file: <base_profile>/filevault.yml
         
-        `filevault_certificate_file: 'files/certificates/FileVaultMaster.der.cer'`
+        filevault_certificate_file: 'files/certificates/FileVaultMaster.der.cer'
 
 ### Generate a new encryption certificate
 
