@@ -409,7 +409,8 @@ When provisioning a new employee machine it is recommended to run the provision 
             ./splinter provision -c custom-name.cfg
             
     * If you are NOT using a configuration file:
-    
+
+            # You need to escape spaces when defining the user's full name
             ./splinter provision -u newemployee -f 'Full Name' -p 'cleartextnewuserpass' -b base-profile -r role-profile -h 'Computer-Name'
     
 4. Splinter will request you to enter the current user account (to be used as `sudo` password throughout the whole process).
@@ -446,5 +447,4 @@ If no Sophos guided steps window appears then:
 
 2. Click the `Allow` button next to the request of authorisation for "Sophos" software
 
-
-> When logging in for the first time the employee will be requested to change its password
+__When logging in for the first time the employee will be requested to change its password__
