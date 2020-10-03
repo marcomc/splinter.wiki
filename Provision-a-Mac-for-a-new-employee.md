@@ -85,12 +85,13 @@ You can __modify or copy the `base` and `example` profiles__ provided with the i
 
 2. In your `role` profiles include only the configuration files and attributes meant to override the `base` profile values according to specific needs of an employee role or machine use.
 
-
 >Any `role` profile setting will be merged with the settings defined in the `base` profiles(s). _The values defined in a role profile will have priority over the ones defined in the base profile_
 
-Toggle the modules you want to use for the provisioning in `<custom_profile>/modules.yml`
+1. Toggle the `modules` you want to use for the provisioning in `<custom_profile>/modules.yml`
+1. Toggle the `system preferences` you want to customise `<custom_profile>/system_preferences.yml`
 
 Each module has its own configuration file with its own attributes and toggles that you can customise.
+
 
          examples of profiles
         
@@ -110,13 +111,13 @@ Each module has its own configuration file with its own attributes and toggles t
         │   ├── post_provision.yml
         │   ├── sophos-endpoint.yml
         │   ├── ssh_config.yml
-        │   └── system_config.yml
+        │   └── system_preferences.yml
         │
         ├── marketing (role profile)
         │   │
         │   ├── macos_apps_list.yml
         │   ├── modules.yml
-        │   └── system_config.yml
+        │   └── system_preferences.yml
         │
         └── developer (role profile)
             │
@@ -124,7 +125,7 @@ Each module has its own configuration file with its own attributes and toggles t
             ├── modules.yml
             ├── new_user.yml
             ├── ssh_config.yml
-            └── system_config.yml
+            └── system_preferences.yml
 
 It is possible to pre-install a large variety of Mac applications of common user specifying them as Homebrew Casks list:
         
