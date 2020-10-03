@@ -35,7 +35,7 @@ If you intend to create more than one new user with different personalisations t
 1. customising the `base` profile with all the common settings
 2. create a copy of the `example` profile for each new user to solely contains the settings that differ for each user.
 
-The `base` profile includes the __full set of configuration files with the full set of configuration attributes set the the most common desired values__.
+The `base` profile includes the __full set of configuration files with the full set of attributes already set to the most commonly desired values__.
 
 >Each module has its own configuration file with its own attributes and toggles that you can customise.
 
