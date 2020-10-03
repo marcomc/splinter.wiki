@@ -351,7 +351,7 @@ You can also add a custom company desktop background image
         # file: <base_profile>/system_preferences.yml
         
         DesktopScreenSaver_Enabled:  yes
-        DesktopScreenSaver_BackGroundImage: "files/desktop_pictures/custom_desktop_image.jpg"  Background iamge
+        DesktopScreenSaver_BackGroundImage: "files/desktop_pictures/custom_desktop_image.jpg"
 
 
 ## Create the provisioning package
