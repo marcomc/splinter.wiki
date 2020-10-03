@@ -145,9 +145,9 @@ Add the `Terminal` application (located in `/Applications/Utilities/`) to the "F
         # You need to escape spaces when defining the user's full name
         ./splinter provision -u new_username -f 'My\ Loved\ Kid' -p 'clear-text-password'
 
-> Alternatively you can add the user's details in splinter.cfg (make a copy of example-splinter.cfg).
+> Alternatively you can add the user's details in `splinter.cfg` (make a copy of `example-splinter.cfg`).
 
-        # when using splinter.cfg you don't need to user provision parameters
+        # when using `splinter.cfg` you don't need to user provision parameters
         ./splinter provision
 
 __When logging in for the first time the new user will be requested to change its password__
