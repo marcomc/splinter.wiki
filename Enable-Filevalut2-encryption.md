@@ -8,7 +8,7 @@ If you want to use Filevault2 you have 2 options:
 
 1. [Personal Recover Key](#personal-recover-key)
 2. [Institutional Recovery Key](#institutional-recovery-key)
- * [Generate a new encryption certificate](#generate-a-new-encryption-certificate)
+  * [Generate a new encryption certificate](#generate-a-new-encryption-certificate)
 
 
 # Personal Recovery Key
