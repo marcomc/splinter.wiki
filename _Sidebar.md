@@ -14,4 +14,6 @@
 ### HOW-TOs
 [**Install Splinter**](https://github.com/marcomc/splinter/wiki/Install-Splinter)
 
-[**Enable FileValt2**](https://github.com/marcomc/splinter/wiki/Enable-Filevalut2-encryption)
+[**Enable FileValt2 encryption**](https://github.com/marcomc/splinter/wiki/Enable-Filevalut2-encryption)
+
+[**Create a custom profiles repository**](https://github.com/marcomc/splinter/wiki/Create-a-custom-profiles-repository)
