@@ -1,10 +1,10 @@
-Enable this Filevalut2 in your `base` profile:
+Enable this FileVault2 in your `base` profile:
 
         # file: <base_profile>/modules.yml
         
         configure_filevault: yes
 
-If you want to use Filevault2 you have 2 options:
+If you want to use FileVault2 you have 2 options:
 
 1. [Personal Recover Key](#personal-recover-key)
 2. [Institutional Recovery Key](#institutional-recovery-key)
@@ -13,7 +13,7 @@ If you want to use Filevault2 you have 2 options:
 
 # Personal Recovery Key
 
-The recovery key will be automatically generated after Filevalut2 is enabled and stored by default in the new user's Desktop in form of a cleartext file that the user will have to safely store somewhere out of the machine itself and communicate it to the system administrators.
+The recovery key will be automatically generated after FileVault2 is enabled and stored by default in the new user's Desktop in form of a cleartext file that the user will have to safely store somewhere out of the machine itself and communicate it to the system administrators.
 
 > __Even when using an institutional recovery key a personal recovery key will be created by default__ so that the user that forgot its password can decrypt its computer drive without the need to have the company certificate master key password.
 
