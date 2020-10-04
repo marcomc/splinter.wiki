@@ -68,7 +68,7 @@ __All modules are disabled by default__, you will need to:
 
       ```
       # file: <base_profile>/modules.yml
-      configure_system: no
+      configure_system: yes
       ```
 2. Toggle to `yes` only the single system preferences you want to configure
    > make sure to toggle to `no` any system preference you do not want to modify
