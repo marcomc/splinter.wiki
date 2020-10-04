@@ -7,9 +7,9 @@
 An opinionated provisioning tool for macOS automated with Ansible
 ```
 
-// [source,markdown]
+// [source,asciidoc]
 // ----
-// include::Install-Splinter.md[]
+// include::Install-Splinter.asciidoc[]
 // ----
 
 * [What does Splinter do?](#what-does-splinter-do)
