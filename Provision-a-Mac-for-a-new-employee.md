@@ -5,7 +5,7 @@
         * [Enable and configure the desired provisioning modules](#enable-and-configure-the-desired-provisioning-modules)
         * [Upload your custom profiles to your Github account](#upload-your-custom-profiles-to-your-github-account)
     * [Create your custom configuration files](#create-your-custom-configuration-files)
-    * [Enable Filevalut2 encryption](#enable-filevalut2-encryption)
+    * [Setup FileVaul2 encryption](#setup-filevault2-encryption)
     * [Add Sophos Anti-Virus Endpoint installer](#add-sophos-anti-virus-endpoint-installer)
     * [Add custom profile and desktop background pictures](#add-custom-profile-and-desktop-background-pictures)
     * [Create the provisioning package](#create-the-provisioning-package)
@@ -23,7 +23,7 @@ Prepare a provisioning package configured with:
 * The `base` profile with standard settings that will apply to all the machine.
 * and `role` profiles with settings dedicated to the department or employee role.
 * configuration files for each machine
-* Filevault2 encryption certificates
+* FileVault2 encryption certificates
 * Antivirus installer (only Sophos Endpoint is supported at the moment)
 
 Profiles example:
@@ -222,7 +222,7 @@ __Note: For the computer name to applied, make sure to set__:
 
         configure_system: yes
         
-## Enable Filevalut2 encryption
+## Setup FileVault2 encryption
 
 Enable this Filevalut2 in your `base` profile:
 
