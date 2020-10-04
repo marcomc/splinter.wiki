@@ -224,13 +224,13 @@ __Note: For the computer name to applied, make sure to set__:
         
 ## Setup FileVault2 encryption
 
-Enable this Filevalut2 in your `base` profile:
+Enable this FileVault2 in your `base` profile:
 
         # file: <base_profile>/modules.yml
         
         configure_filevault: yes
 
-Follow these instructions to [activate FileVault2 with an Institutional or Personal Recovery Key](https://github.com/marcomc/splinter/wiki/Enable-Filevalut2-encryption)
+Follow these instructions to [activate FileVault2 with an Institutional or Personal Recovery Key](https://github.com/marcomc/splinter/wiki/Enable-FileVault2-encryption)
 
 ## Add Sophos Anti-Virus Endpoint installer
 If you have a company subscription for Sophos Anti-Virus Endpoint
