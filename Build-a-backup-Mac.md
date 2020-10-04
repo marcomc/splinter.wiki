@@ -5,7 +5,7 @@
         * [Enable and configure the desired provisioning modules](#enable-and-configure-the-desired-provisioning-modules)
         * [Upload your custom profiles to your Github account](#upload-your-custom-profiles-to-your-github-account)
     * [Export your current system preferences and dotfiles and app lists](#export-your-current-system-preferences-and-dotfiles-and-app-lists)
-    * [Create your list of non-MAS and non-Cask Applications](create-your-list-of-non-mas-and-non-cask-applications)
+    * [Create your list of non-MAS and non-Cask Applications](#create-your-list-of-non-mas-and-non-cask-applications)
     * [Setup FileVault2 encryption](#setup-filevault2-encryption)
     * [Add custom profile and desktop background pictures](#add-custom-profile-and-desktop-background-pictures)
     * [Create the provisioning package](#create-the-provisioning-package)
