@@ -149,7 +149,7 @@ This will generate a Personal Recovery Key that will be saved in the desktop of 
 
 In case you want to use the same FileVault2 Master password for both your main and backup machines, [you can consider using an Institutional Recover key explained here](https://github.com/marcomc/splinter/wiki/Enable-FileVault2-encryption).
 
-## Add custom profile and desktop background pictures for the current user
+## Add custom profile and desktop background pictures
 
 1. Copy the profile picture you want to assign to your backup machine account in `.jpg` or `.png` formats into:
 
