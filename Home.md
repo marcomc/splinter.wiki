@@ -6,12 +6,6 @@
          2020 (c) MarcoMC - github.com/marcomc/splinter
 An opinionated provisioning tool for macOS automated with Ansible
 ```
-
-[source,asciidoc]
-----
-include::Install-Splinter.asciidoc[]
-----
-
 * [What does Splinter do?](#what-does-splinter-do)
   * [BASH script](#bash-script)
   * [Ansible playbook](#ansible-playbook)
