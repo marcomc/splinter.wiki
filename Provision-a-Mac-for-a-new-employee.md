@@ -166,6 +166,7 @@ Uploading profiles to a Github repository is not mandatory but is recommended
 
 > If you name the profiles repository `splinter-profiles` it won't be necessary to specify the `custom_profiles_repo` value in the splinter's config file
 
+Review the instruction about how to [create a custom profiles repository](https://github.com/marcomc/splinter/wiki/Create-a-custom-profiles-repository) and store it in GitHub.
 
 
 ## Create your custom configuration files
