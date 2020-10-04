@@ -76,7 +76,7 @@ __All modules are disabled by default__, you will need to:
         configure_system:          no  # Set default settings for the operating system, fine-tuning in osx_config.yml
         configure_dotfiles:        yes # Import your exported dotfiles (explained below)
         configure_extra_packages:  no  # you will restore your system preferences from and export of your current settings
-        configure_setapp:          no  # Install SetApp application store and launch it, you will to sing-in and download your favourites manually from tha app
+        configure_setapp:          no  # Install SetApp application store and launch it, you will to sing-in and download your favourites manually from the app
         install_mas_apps:          yes # Install apps from Mac App Store
         install_macos_apps:        yes # Install apps from direct links: apps not available in Mac App Store or as a Homebrew Cask
 
@@ -92,9 +92,9 @@ __All modules are disabled by default__, you will need to:
 
     ./splinter export all
 
-This command will export to `./files/lists` and `./file/system_preferences` the following files (if you have any of these subsystems installed):
+This command will export to `./files/lists` and `./files/preferences` the following files (if you have any of these subsystems installed):
 
-    files/system_preferences  # your system preferences
+    files/preferences         # your system preferences
                               # your application settings
                               # Dock and menu bar settings
                               # your Internet Accounts registered in System Preferences (iCloud, Google Accounts, etc.)
