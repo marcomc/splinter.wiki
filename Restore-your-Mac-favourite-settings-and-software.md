@@ -21,7 +21,8 @@ or remove the broken Homebrew directory and:
 
 You will prepare a profile with your favourite settings to be used in the future to restore your system preferences and user settings to your desired state.
 
-> This is a process to revert your preferred configurations on your running system. If you want to reset your Mac follow the instructions to [Rebuild a Mac to a clean state](Rebuild-a-Mac-to-a-clean-state)
+> This is a process to prepare a profile that will allow you to revert your preferred configurations on your running system in the future.
+If you want to reset your Mac follow the instructions to [Rebuild a Mac to a clean state](Rebuild-a-Mac-to-a-clean-state)
 
 ## Install Splinter in your Mac
 
