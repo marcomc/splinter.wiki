@@ -17,10 +17,11 @@ For example, If you have messed with Homebrew:
 or remove the broken Homebrew directory and:
 * __let Splinter reinstall it from scratch with all your desired Casks and packages__
 
-
 #  Prepare a restorable profile
 
 You will prepare a profile with your favourite settings to be used in the future to restore your system preferences and user settings to your desired state.
+
+> This is a process to revert your preferred configurations on your running system. If you want to reset your Mac follow the instructions to [Rebuild a Mac to a clean state](Rebuild-a-Mac-to-a-clean-state)
 
 ## Install Splinter in your Mac
 
@@ -37,9 +38,7 @@ The `base` profile includes the __full set of configuration files with the full 
         base profiles structure
 
         profiles/
-        │
         └── base
-            │
             ├── current_user.yml
             ├── dotfiles.yml
             ├── extra_packages.yml
